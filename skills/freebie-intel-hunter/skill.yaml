@@ -1,0 +1,5 @@
+name: "freebie_intel_hunter"
+title: "免费情报猎手"
+description: "每天自动猎取免费且免绑卡的 VPS、API 额度、一级域名与订阅 bug 级羊毛，带热点追踪与信息搜集整理，三条腿为 freebie-radar、hotspot-radar 与 stealth-web-fetch，做免费情报筛选、新源接入或开源项目逆向拆解时使用。"
+category: "Work and knowledge"
+include_in_prompt: true

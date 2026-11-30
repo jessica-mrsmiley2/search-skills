@@ -1,0 +1,5 @@
+name: stealth_web_fetch
+title: Stealth Web Fetch
+description: Fetch pages that sit behind Cloudflare or other anti-bot shields by escalating through a tested ladder from plain fetch to Scrapling stealth and UR residential proxy, with CloakBrowser as the fast fallback.
+category: Work and knowledge
+include_in_prompt: false
